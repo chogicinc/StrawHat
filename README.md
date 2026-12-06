@@ -1,6 +1,6 @@
 # 路飞的草帽（Stardew Valley mod）
 
-在海滩找到草帽海贼团的宝箱，戴上里面的路飞草帽，乔巴就会跟着你走。遇到怪物时他会变成大乔巴保护你、给你回血，在矿井里还会帮你开矿，按 Q 可以切换成兽形态骑着走；站着不动一会儿，他会坐下来吃棉花糖。
+在海滩找到草帽海贼团的宝箱，戴上里面的路飞草帽，乔巴就会跟着你走。遇到怪物时他会变成大乔巴保护你、给你回血，在矿井里还会帮你开矿，按 Q 可以切换成兽形态骑着走，按 B 他会鼓成气球带你飞到别的地方；站着不动一会儿，他会坐下来吃棉花糖。
 
 需要 Stardew Valley 1.6 和 [SMAPI](https://smapi.io) 4.0 以上，Windows 和 Mac 都可以用。
 
@@ -24,6 +24,7 @@
 | 戴上 / 摘下草帽 | 乔巴出现 / 离开 |
 | Q | 在人形态和兽形态之间切换 |
 | X | 让乔巴原地待命 / 重新跟随 |
+| B | 选一个目的地，乔巴变成气球带你飞过去（只能在户外起飞） |
 | 右键点兽形态的乔巴 | 骑上去，和骑马一样 |
 
-Q 和 X 可以在 `config.json` 里改；装了 [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098) 的话，也可以在游戏设置里改。
+Q、X 和 B 可以在 `config.json` 里改；装了 [Generic Mod Config Menu](https://www.nexusmods.com/stardewvalley/mods/5098) 的话，也可以在游戏设置里改。
